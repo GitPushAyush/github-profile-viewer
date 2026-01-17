@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(180deg, #f8fafc, #eef2f7);
+    color: #1f2937;
+}
+
+/* ===== HEADER ===== */
+#heading {
+    height: 260px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+}
+
+#heading h1 {
+    font-size: 48px;
+    font-weight: 400;
+    color: #ffffff;
+    letter-spacing: 1px;
+}
+
+/* ===== SEARCH BAR ===== */
+.but {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: -30px;
+}
+
+.input {
+    width: 260px;
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: 1px solid #cbd5f5;
+    outline: none;
+    font-size: 15px;
+}
+
+.input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+.but button {
+    padding: 12px 20px;
+    background-color: #2563eb;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: background 0.3s ease;
+}
+
+.but button:hover {
+    background-color: #1e40af;
+}
+
+/* ===== PROFILE GRID ===== */
+.profiles {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 24px;
+    padding: 60px 40px;
+}
+
+/* ===== PROFILE CARD ===== */
+.cards {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+    padding: 24px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cards:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== AVATAR ===== */
+.cards img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    border: 4px solid #e0e7ff;
+    object-fit: cover;
+    margin-bottom: 16px;
+}
+
+/* ===== USERNAME ===== */
+.cards h2 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+/* ===== LINK ===== */
+.cards a {
+    display: inline-block;
+    margin-top: 8px;
+    text-decoration: none;
+    color: #2563eb;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.cards a:hover {
+    text-decoration: underline;
+}
+
